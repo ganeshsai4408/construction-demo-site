@@ -1,12 +1,9 @@
 import type { Metadata } from "next";
-import { Outfit } from "next/font/google";
 import "./globals.css";
 
-const outfit = Outfit({ subsets: ["latin"] });
-
 export const metadata: Metadata = {
-  title: "Premium Real Estate Showcase",
-  description: "Built on Trust, Delivered with Precision.",
+  title: "Premium Real Estate Showcase - Construction & Development",
+  description: "Built on Trust, Delivered with Precision. Professional construction and real estate solutions.",
 };
 
 export default function RootLayout({
@@ -16,7 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${outfit.className} bg-bg-dark text-white antialiased`}>
+      <body style={{ fontFamily: "Tahoma, Verdana, Arial, sans-serif", fontSize: "11px" }}>
         {children}
       </body>
     </html>
